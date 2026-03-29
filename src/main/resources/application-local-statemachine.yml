@@ -1,0 +1,16 @@
+spring:
+  # MongoDB is fully managed natively by Flapdoodle when spring-data-mongodb tests are on the classpath
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: orchestrator
+      
+  # Kafka connection for the primary application beans
+  kafka:
+    bootstrap-servers: localhost:9092
+    properties:
+      schema.registry.url: http://localhost:8084
+      
+server:
+  port: 8080

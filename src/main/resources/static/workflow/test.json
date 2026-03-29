@@ -1,0 +1,6 @@
+{
+  "example_workflow": {
+    "status": "RUNNING",
+    "description": "This static file simulates the previous Apache htdocs mount"
+  }
+}
